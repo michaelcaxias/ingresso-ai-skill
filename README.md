@@ -4,6 +4,20 @@ Acha em segundos sessões de cinema no ingresso.com com lugares juntos, na sua c
 
 > Projeto **não oficial**, sem vínculo com o ingresso.com. Usa os mesmos endereços que o site usa para montar as páginas; eles podem mudar ou ser bloqueados. Confira os termos de uso do site. Só consulta: não usa login, não reserva e não compra.
 
+## Exemplo
+
+4 lugares juntos, dublado, em Curitiba, depois das 19h.
+
+**Saída do script**
+
+![Terminal com as três melhores sessões, poltronas, preços e links](docs/img/busca-terminal.png)
+
+**Resposta resumida em tabela**
+
+![Tabela com horário, cinema, poltronas e preço de quatro meias](docs/img/tabela-resposta.png)
+
+> Prints de uma busca de dezembro de 2026. Lugares e preços mudam.
+
 ## Requisitos
 
 Python 3.8 ou mais novo. Nenhuma biblioteca extra.
